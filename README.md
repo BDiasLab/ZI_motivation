@@ -1,2 +1,2 @@
 # ZI_motivation
-run in RStudio
+run .rmd file in RStudio
