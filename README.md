@@ -2,8 +2,8 @@
 
 Data and analysis code for:
 
-**The GABAergic Zona Incerta Is a Sensory-Motivational Integration Hub That
-Bidirectionally Controls Motivational Drive**
+**Demonstrating the ability of GABAergic cells in the zona incerta to modulate
+motivation**
 Laura Korobkova and Brian G. Dias
 
 The study combines chemogenetic and optogenetic manipulation of GABAergic
