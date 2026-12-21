@@ -4,7 +4,7 @@
 "GI DREADD - Memory",8,9,17,2,"cont (n=7), GI (n=10)"
 "GQ DREADD - Progressive Ratio",16,14,30,2,"gfp (n=9), hm3dgq (n=21)"
 "GQ DREADD - Probe Test",6,7,13,1,"hm3dgq (n=13)"
-"Fiber Photometry - Reward Discrimination",8,10,18,NA,"—"
+"Fiber Photometry - Reward Discrimination",4,5,9,NA,"—"
 "Optogenetic - Progressive Ratio",7,6,13,NA,"—"
 "Optogenetic - Attention Training",9,6,15,NA,"—"
 "Optogenetic - IRT",9,6,15,NA,"—"
