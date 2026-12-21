@@ -80,6 +80,13 @@ reviewer request for waveform analysis of **Figure 3**.
 Run `modality_comparison.py` with an optional post-event window in seconds
 (default 1.0); all other scripts take no arguments.
 
+`modality_comparison.py` writes the per-animal parameter table to
+`../data/photometry_waveform_params.csv`. The statistics reported for those
+parameters (Kruskal-Wallis across event types, pairwise Wilcoxon rank-sum tests
+and rank-biserial effect sizes) are computed in `../ZI_Motivation_clean.Rmd`,
+section 4, so that all inferential statistics in the manuscript are produced by
+R; the Python scripts perform signal processing only.
+
 ---
 
 ## behaviour/
