@@ -71,6 +71,13 @@ outputs have been stripped to keep the repository small.
   photometry notebooks)
 - **MATLAB** R2021b or later, for `code/photometry/matlab/`
 
+## License
+
+Released under the MIT License; see [LICENSE](LICENSE).
+
+The licence covers the code in this repository. The datasets in `data/` are
+released alongside it for reuse with attribution to the paper.
+
 ## Contact
 
 Questions about the data or code: korobkov@usc.edu
